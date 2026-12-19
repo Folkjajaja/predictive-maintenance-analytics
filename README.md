@@ -1,5 +1,7 @@
 # Predictive Maintenance Analytics Project
 
+**Live Dashboard:** [คลิกเพื่อดู Dashboard](https://predictive-maintenance-analytics.streamlit.app/)
+
 ## Key Insights
 - **ภาพรวม:** จากข้อมูลทั้งหมด 10,000 รายการ พบเครื่องจักรพัง 339 ครั้ง (3.39%)
 - **แยกตามเกรดสินค้า (Type):** เกรด L มีอัตราการพังสูงสุด (3.92%) เกรด M มีอัตราการพังสูงสุด (2.77%) เกรด H มีอัตราการพังสูงสุด (2.09%)
